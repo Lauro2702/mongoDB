@@ -1,3 +1,4 @@
+// Active: 1796162515309@@Lauro_Melo@null@sample_mflix
 db("sample_mflix").collection("movies").drop();
 db("sample_mflix").collection("comments").drop();
 
